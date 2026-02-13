@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine's Day ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: 'Pacifico', cursive;
+            text-align: center;
+            color: white;
+            overflow: auto;
+            min-height: 100vh;
+        }
+
+        .container {
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 22px;
+            margin-top: 20px;
+        }
+
+        img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            margin-top: 30px;
+            border: 5px solid white;
+            box-shadow: 0 0 20px white;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px white, 0 0 20px white;
+            }
+            to {
+                text-shadow: 0 0 20px red, 0 0 30px red;
+            }
+        }
+
+        .heart {
+            position: absolute;
+            color: white;
+            font-size: 20px;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                top: -10%;
+            }
+            100% {
+                top: 110%;
+            }
+        }
+
+        .love-btn {
+        margin-top: 15px;
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 25px;
+        background-color: white;
+        color: #ff4d6d;
+        cursor: pointer;
+        transition: 0.3s;
+       }
+       
+       a {
+        display: block;
+        margin-top: 20px;
+       }
+
+        .love-btn:hover {
+        background-color: #ff4d6d;
+        color: white;
+        transform: scale(1.1);
+       }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Happy Valentine's Day My Love ❤️</h1>
+
+        <!-- 🔥 ADD YOUR PHOTO HERE -->
+        <img src="kkp.jpeg" alt="My Love">
+
+        <p>“In a world full of temporary things,<br>
+            you are my forever.<br>
+            With you, love feels safe, warm, and real.<br>
+            Happy Valentine’s Day, my love . 💌”</p>
+        <p>Forever Yours 💖 <br>
+        I Love You So Much ❤️</p>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="heart" style="left:10%;">❤️</div>
+    <div class="heart" style="left:30%; animation-delay:1s;">❤️</div>
+    <div class="heart" style="left:50%; animation-delay:2s;">❤️</div>
+    <div class="heart" style="left:70%; animation-delay:3s;">❤️</div>
+    <div class="heart" style="left:90%; animation-delay:4s;">❤️</div>
+
+   
+
+<!-- ❤️ CLICK BUTTON -->
+<a href="love.html">
+    <button class="love-btn">Click Here ❤️</button>
+</a>
+
+</body>
+</html>
